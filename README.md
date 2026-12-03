@@ -1,4 +1,4 @@
-# PyHost — Local Game Server Manager
+# PyHost - Local Game Server Manager
 
 **PyHost** is a modern desktop application built with Python and CustomTkinter that lets you create, configure, and launch local Minecraft servers in one click — complete with built-in **Playit.gg** tunneling so your friends can join from anywhere without port forwarding.
 
